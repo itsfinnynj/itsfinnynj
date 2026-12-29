@@ -1,0 +1,7 @@
+{
+  "username":"itsfinnynj", "name":"FINNY", "role":"AI Product Designer at Mitratech", "location":"London, UK",
+  "about":[["Now","Design AI tools people can question, edit and correct."],["Process","Sketch in Figma, then test the interaction on a device."],["Details","Check keyboard navigation, loading and error recovery."],["Shipped","Built Figma HTML Capture Kit to freeze fleeting UI states."]],
+  "stack":["Figma","React","Next.js","Flutter","JavaScript","Firebase","Vue.js","GitHub"],
+  "projects":[["figma-html-capture-kit","Freeze an open dropdown and bring it into Figma.","JavaScript","Figma / Design tools"],["chatapp-react-native","Chat in real time with a Firebase backend.","JavaScript","React Native / Expo"],["Vue.js-Weather-App","Look up live weather with OpenWeather.","Vue","Vue.js / API"],["quoteable-api-android-app","Get a random quote with a single tap.","Java","Android / API"]],
+  "links":{"GitHub":"https://github.com/itsfinnynj","Projects":"https://github.com/itsfinnynj?tab=repositories","X":"https://x.com/finnynj","Capture Kit":"https://github.com/itsfinnynj/figma-html-capture-kit"}
+}

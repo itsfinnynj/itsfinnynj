@@ -1,18 +1,19 @@
-# Hi, I’m Finny 👋
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/header-dark.svg"><img src="profile/cards/header-light.svg" width="100%" alt="Finny Jose, AI Product Designer at Mitratech, London, UK "></picture>
 
-I’m an **AI Product Designer at Mitratech**, where I design and build AI-powered products.
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-dark.svg"><img src="profile/cards/about-light.svg" width="100%" alt="Design AI tools people can question, edit and correct. Sketch in Figma, then test the interaction on a device. Check keyboard navigation, loading and error recovery. Built Figma HTML Capture Kit to freeze fleeting UI states. "></picture>
 
-I move between Figma and code. A sketch helps me figure out what belongs on the screen. A working prototype helps me answer the harder questions. When should AI step in? How can someone spot a mistake, correct it, and keep going?
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stack-dark.svg"><img src="profile/cards/stack-light.svg" width="100%" alt="Figma, React, Next.js, Flutter, JavaScript, Firebase, Vue.js, GitHub "></picture>
 
-**What I work on**
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img src="profile/cards/stats-light.svg" width="49%" alt="Commits: 35, PRs: 0, Issues: 0, Stars: 5, Repos: 38 "></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img src="profile/cards/languages-light.svg" width="49%" alt="Language share by bytes in public non-fork repositories "></picture>
 
-- 🧠 **AI interactions** — how people review, edit, and act on AI suggestions
-- ✏️ **Product design** — mapping complex tasks into clear steps and designing the screens in Figma
-- 🛠️ **Working prototypes** — testing ideas in React, Next.js, and Flutter
-- 🔎 **Interaction details** — keyboard navigation, loading states, and recovery when something goes wrong
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img src="profile/cards/streak-light.svg" width="100%" alt="Past year: 622 contributions, current streak 0, longest 6 "></picture>
 
-## About Me
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/projects-dark.svg"><img src="profile/cards/projects-light.svg" width="100%" alt="Selected projects "></picture>
 
-- 💻 I’m a designer who writes code. I like trying an interaction on a real device before settling on a design.
-- 🧰 I built [Figma HTML Capture Kit](https://github.com/itsfinnynj/figma-html-capture-kit) after running into a small frustration. The dropdown I wanted to capture would close as soon as I clicked away. The tool freezes it in place so I can copy it into Figma.
-- 💬 I’m always up for comparing notes on AI product design, prototyping in code, and the little tools that make design work easier.
+<a href="https://github.com/itsfinnynj/figma-html-capture-kit"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project0-dark.svg"><img src="profile/cards/project0-light.svg" width="49%" alt="figma-html-capture-kit: Freeze an open dropdown and bring it into Figma. "></picture></a> <a href="https://github.com/itsfinnynj/chatapp-react-native"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project1-dark.svg"><img src="profile/cards/project1-light.svg" width="49%" alt="chatapp-react-native: Chat in real time with a Firebase backend. "></picture></a>
+
+<a href="https://github.com/itsfinnynj/Vue.js-Weather-App"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project2-dark.svg"><img src="profile/cards/project2-light.svg" width="49%" alt="Vue.js-Weather-App: Look up live weather with OpenWeather. "></picture></a> <a href="https://github.com/itsfinnynj/quoteable-api-android-app"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project3-dark.svg"><img src="profile/cards/project3-light.svg" width="49%" alt="quoteable-api-android-app: Get a random quote with a single tap. "></picture></a>
+
+<a href="https://github.com/itsfinnynj"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link0-dark.svg"><img src="profile/cards/link0-light.svg" width="23%" alt="GitHub "></picture></a> <a href="https://github.com/itsfinnynj?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link1-dark.svg"><img src="profile/cards/link1-light.svg" width="23%" alt="Projects "></picture></a> <a href="https://x.com/finnynj"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link2-dark.svg"><img src="profile/cards/link2-light.svg" width="23%" alt="X "></picture></a> <a href="https://github.com/itsfinnynj/figma-html-capture-kit"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link3-dark.svg"><img src="profile/cards/link3-light.svg" width="23%" alt="Capture Kit "></picture></a>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/footer-dark.svg"><img src="profile/cards/footer-light.svg" width="100%" alt="git push origin main: Everything up-to-date "></picture>
